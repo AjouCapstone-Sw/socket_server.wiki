@@ -1,0 +1,14 @@
+# [ constant : SNAKE_CASE (with Capital Letter) ]
+
+export const SUCCESS_MESSAGE = '성공!' ✅ <br />
+export const successMessage ='성공!' ❌<br />
+
+# [ variable : camelCase ]
+
+const inputVariable ✅<br />
+const InputVariable ❌<br />
+
+# [ function : camelCase ] => 함수형
+
+const handleClick  = () => {} ✅<br />
+const handle_click = () => {} ❌<br />
